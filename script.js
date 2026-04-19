@@ -1,4 +1,4 @@
-const api_key = "88e58d353c3212f80d19881c3aeacd65";
+const api_key = "";
 const btn = document.getElementById("info-btn");
 const input = document.getElementById("City-Name");
 const infobox = document.querySelector(".info");
